@@ -1,15 +1,32 @@
-# Git Day 1 – İlk Adımlar
+# Day 1 – Repo başlatmak
 
-Bu dosya, Git eğitimine sıfırdan başlamak için örnek bir çalışma dosyasıdır.
+MasterFabric Academy / Bölüm 1 / Scenario 1
 
-## Bugünün hedefi
+## Ne yaptım
 
-- Bir dosya oluşturmak
-- Değişikliği stage etmek (`git add`)
-- Commit almak (`git commit`)
-- Uzak repoya göndermek (`git push`) — onay sonrası
+- Yeni klasör açtım: `Desktop/git-day1-practice`
+- İçine girdim
+- `git init` çalıştırdım
+- `.git` klasörü oluştu → repo hazır
 
-## Notlar
+## Aklımda kalanlar
 
-Working directory → Staging area → Commit history
+- Git, projenin geçmişini tutuyor. İlk adım: klasörü repo yapmak.
+- `git init` = “burayı takip etmeye başla”
+- Gizli `.git` klasörü = Git’in kendi defteri
+- `one-hundered-days` zaten repo. Yeni işi `main`’de değil, ayrı branch’te yap.
 
+## Komutlar
+
+```bash
+mkdir benim-proje
+cd benim-proje
+git init
+ls -la
+```
+
+`.git` görüyorsan tamam.
+
+## Sonraki
+
+Scenario 2: dosya ekle → `git add` → `git commit`
