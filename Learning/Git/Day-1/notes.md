@@ -75,9 +75,3 @@ git log --oneline
 - **Staging area:** commit’e koyacaklarımın sepeti
 - **Commit:** sepeti tarihe mühürlemek
 - **Commit message:** mühürün kısa açıklaması
-
----
-
-## Sonraki gün (Day 2)
-
-Hâlâ Bölüm 1 → Scenario 3 (status & history) + Scenario 4 (gitignore)
